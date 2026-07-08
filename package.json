@@ -1,0 +1,22 @@
+{
+  "name": "automation_course",
+  "version": "1.0.0",
+  "description": "Projeto base Playwright + Cucumber para automação do Extra Mercado",
+  "scripts": {
+    "test": "cucumber-js",
+    "test:smoke": "cucumber-js --tags @smoke",
+    "test:busca": "cucumber-js --tags @busca",
+    "test:categoria": "cucumber-js --tags @categoria",
+    "test:headed": "HEADLESS=false cucumber-js",
+    "test:smoke:headed": "HEADLESS=false cucumber-js --tags @smoke"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.9.0",
+    "@playwright/test": "^1.61.1",
+    "playwright": "^1.61.1"
+  }
+}
